@@ -1,26 +1,12 @@
-
+# Settings for the index page of a project repository's GitHub Pages site.
+#
+# Workflows 01 and 04 copy this folder to the gh-pages branch of the repository
+# that calls them, and add these settings below the last line of this file:
+#
+#   repo, owner, repo_name   the repository, e.g. ucsb-cs156/proj-dining
+#   pull_requests            its open pull requests, and what each one touches
 title: Documentation
-description: >- # this means to ignore newlines until "baseurl:"
-  When reviewing a PR for this repo, you can see what the documentation,
-  e.g. the storybook, will look like when published for the branches
-  named above.
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
-
-# Build settings
-theme: minima
-plugins:
-  - jekyll-feed
-
-collections:
-  branches:
-    output: true
-    permalink: /branches/:path/
-
-repo_name: "TBD"
-
-
 repo: ucsb-cs156-f26/proj-courses-f26-02
 owner: ucsb-cs156-f26
 repo_name: proj-courses-f26-02
-pull_requests: [{"author":{"id":"U_kgDODg22iw","is_bot":false,"login":"timothyhu1","name":""},"headRefName":"th-modifyUpdateCoursesDataJobTest","number":49,"title":"th - added getter tests to UpdateCourseDataJobTests","url":"https://github.com/ucsb-cs156-f26/proj-courses-f26-02/pull/49"},{"author":{"id":"U_kgDODhAzXg","is_bot":false,"login":"zsjkwon","name":"Zach"},"headRefName":"zk-fix-enrollment-hist","number":48,"title":"zk - fixed handle course history API response in enrollment search","url":"https://github.com/ucsb-cs156-f26/proj-courses-f26-02/pull/48"},{"author":{"id":"U_kgDOCM7eew","is_bot":false,"login":"ekuchhal","name":"Eshaan Kuchhal"},"headRefName":"ek-course-details-fixes","number":47,"title":"ek - update CourseDetailsTable days catch and currentUser initialData","url":"https://github.com/ucsb-cs156-f26/proj-courses-f26-02/pull/47"}]
+pull_requests: [{"author":{"id":"U_kgDODg22iw","is_bot":false,"login":"timothyhu1","name":""},"backend":true,"frontend":false,"frontendSrc":false,"headRefName":"th-modifyUpdateCoursesDataJobTest","number":49,"title":"th - added getter tests to UpdateCourseDataJobTests","url":"https://github.com/ucsb-cs156-f26/proj-courses-f26-02/pull/49"},{"author":{"id":"U_kgDODhAzXg","is_bot":false,"login":"zsjkwon","name":"Zach"},"backend":false,"frontend":true,"frontendSrc":true,"headRefName":"zk-fix-enrollment-hist","number":48,"title":"zk - fixed handle course history API response in enrollment search","url":"https://github.com/ucsb-cs156-f26/proj-courses-f26-02/pull/48"}]
